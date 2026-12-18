@@ -1,8 +1,6 @@
 # Portfolio Website
 
-🚀 **Live Website:** [Visit My Portfolio](https://portfolio-2-0-1j4k-8f7e2c8ej-nikhilth48s-projects.vercel.app/)
-
-⚡ **Vercel Dashboard:** [Manage Deployment](https://vercel.com/nikhilth48s-projects/portfolio-2-0-1j4k)
+🚀 **Live Website:** [Visit My Portfolio](https://vercel.com/nikhilth48s-projects/portfolio-2-0-1j4k)
 
 ## About the Project
 
