@@ -1,13 +1,24 @@
 # Portfolio Website
 
-🚀[![Live Demo](https://img.shields.io/badge/Live-Demo-green?style=for-the-badge&logo=vercel)](https://portfolio-2-0-1j4k-8f7e2c8ej-nikhilth48s-projects.vercel.app/)
+🚀 **Live Website:** [Visit My Portfolio](https://portfolio-2-0-1j4k-8f7e2c8ej-nikhilth48s-projects.vercel.app/)
+
+⚡ **Vercel Dashboard:** [Manage Deployment](https://vercel.com/nikhilth48s-projects/portfolio-2-0-1j4k)
 
 ## About the Project
-This is my personal developer portfolio showcasing my projects, skills, and experience in cloud computing, web development, and game development.
+
+My personal developer portfolio showcasing my projects, technical skills, and experience in Cloud Computing, Web Development, AI, and Game Development.
 
 ## Features
+
 - Modern UI/UX design
-- Responsive layout
-- Animated sections
-- Project showcase
-- Contact section
+- Fully responsive layout
+- Smooth animations and transitions
+- Interactive project showcase
+- Technical skills and experience sections
+- Professional contact section
+
+## Deployment
+
+- **Hosting:** Vercel
+- **Repository:** GitHub
+- **CI/CD:** Automatic deployment through GitHub integration
